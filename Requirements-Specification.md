@@ -1,7 +1,7 @@
 #  Requirements Specification
 Functional Requirements (FR)
 FR01: The system shall allow users to create an account and log in
-* The user must register before placing 
+The user must register before placing 
 FR02: The system shall display a list of restaurants
 FR03: The system shall allow users to view menus
 FR04: The system shall allow users to add items to cart
@@ -17,3 +17,5 @@ NFR02: The system shall be available 24/7
 NFR03: The system shall support at least 200 concurrent users
 NFR04: The system shall ensure secure payment processing
 NFR05: The system interface shall be mobile-friendly
+
+[[System overview]]
